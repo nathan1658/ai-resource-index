@@ -1,0 +1,8 @@
+_chat*.txt
+chat_resources*.md
+chat_resources*.json
+scripts/
+title_overrides.json
+node_modules/
+dist/
+.DS_Store
